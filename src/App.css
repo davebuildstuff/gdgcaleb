@@ -1,0 +1,197 @@
+@import url("https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap");
+
+/* @import "tailwindcss"; */
+/* 
+@theme {
+  --color-gry: #767b8a;
+  --color-blk: #0e0e0e;
+  --color-wht: #f9f9f9;
+  --color-gray: #5b5b5b;
+  --color-red: #ea4335;
+  --color-yellow: #f9ab00;
+  --color-green: #34a853;
+  --color-blue: #4285f4;
+} */
+
+body {
+  background: #000;
+  color: #f9f9f9;
+  background-image: url("./assets/images/noise.png");
+  background-size: 180px;
+  background-blend-mode: screen;
+}
+.noisy {
+  background-image: url("./assets/images/noise.png");
+  background-size: 180px;
+  background-blend-mode: screen;
+}
+
+/* pointer-events: none; */
+
+* {
+  font-family: "Google Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+.linkText:hover {
+  color: white;
+  border-color: white;
+}
+
+.featureCard:hover {
+  background-color: #f9f9f9;
+  color: black;
+  border-color: black;
+}
+
+.cta:hover {
+  filter: brightness(110%);
+}
+.hero-cta .overall {
+  /* transform: scale(0); */
+  opacity: 20;
+}
+.hero-cta:hover .overall {
+  transform: scale(13);
+  opacity: 1;
+}
+
+.hero-cta {
+  color: white;
+}
+.hero-cta:hover {
+  color: black;
+}
+
+.featureCard {
+  background-image: url("./assets/images/gdg-pattern.png");
+  background-size: 130px;
+  background-position: center;
+}
+.Footer {
+  background-image: url("./assets/images/gdg-pattern-dark.png");
+  background-size: 130px;
+  background-position: center;
+}
+
+.featureCard .info {
+  padding-block: 0;
+  max-height: 0;
+  opacity: 0;
+}
+
+.featureCard:hover .info {
+  padding-block: 20px;
+  max-height: 300px;
+  opacity: 1;
+}
+
+.und {
+  position: relative;
+}
+.und::before {
+  content: "";
+  background-image: url("./assets/images/underline.svg");
+  position: absolute;
+  width: 100%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  height: 25px;
+  background-position: bottom;
+  bottom: 0;
+}
+
+.read-more:hover {
+  box-shadow: 5px 5px 0;
+}
+
+.MainCard {
+  background-image: url("./assets/images/noise.png");
+  background-size: 180px;
+  background-blend-mode: screen;
+}
+
+.PathCard-PAD:hover .VerticalTitle {
+  background-color: #191919;
+}
+
+.VerticalTitle {
+  background-image: url("./assets/images/gdg-pattern.png");
+  background-size: 130px;
+  background-position: center;
+}
+.form-main {
+  background-image: url("./assets/images/gdg-pattern-low.png");
+  background-size: 130px;
+  background-position: center;
+}
+
+.Form-Pad {
+  /* background-image: url("./assets/images/noise.png"); */
+  background-size: 180px;
+  background-blend-mode: screen;
+  background-color: #0e0e0e;
+}
+
+.PathCard::-webkit-scrollbar,
+.PathCard ::-webkit-scrollbar {
+  background: none;
+  height: 0;
+  width: 0;
+  opacity: 0;
+  display: none;
+}
+
+.glow-edge {
+  animation: rotateGlowEdge 4s linear infinite;
+}
+.event-card:hover .glow-edge {
+  transform: scale(1.2);
+  opacity: 0.9;
+
+  opacity: 0.4;
+}
+
+@keyframes rotateGlowEdge {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (width >= 64rem /* 1024px */) {
+  .MemberCard .info-plate {
+    transform: scale(1.1);
+    opacity: 0;
+  }
+
+  .MemberCard:hover .info-plate {
+    transform: scale(1);
+    opacity: 1;
+  }
+
+  
+
+.rsvp-btn {
+  transform: translateY(5rem) rotate(30deg);
+}
+
+.event-card:hover .rsvp-btn {
+  transform: translateY(0) rotate(0deg);
+}
+
+}
+
+.cursor-dot,
+.cursor-dot * {
+  cursor: url("./assets/images/cursor-dot.svg"), auto;
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  color: black;
+  fill: black;
+  display: none;
+  background: white;
+}
