@@ -14,7 +14,7 @@ const Header = (props) => {
           <Link to="/">
             <div
               className={`linkText h-20 border-b-3 border-transparent hover:border-white active:border-white/40 duration-300 hover:text-white flex items-center ${
-                props.section === 0 ? "text-wht font-semibold" : ""
+                props.section === 0 ? "text-green font-semibold" : ""
               }`}
             >
               Insights
@@ -23,7 +23,7 @@ const Header = (props) => {
           <Link to="/events">
             <div
               className={`linkText h-20 border-b-3 border-transparent hover:border-white active:border-white/40 duration-300 hover:text-white flex items-center ${
-                props.section === 1 ? "text-wht font-semibold" : ""
+                props.section === 1 ? "text-green font-semibold" : ""
               }`}
             >
               Events
@@ -32,7 +32,7 @@ const Header = (props) => {
           <Link to="/team">
             <div
               className={`linkText h-20 border-b-3 border-transparent hover:border-white active:border-white/40 duration-300 hover:text-white flex items-center ${
-                props.section === 2 ? "text-wht font-semibold" : ""
+                props.section === 2 ? "text-green font-semibold" : ""
               }`}
             >
               {" "}
@@ -78,7 +78,7 @@ const Header = (props) => {
         <Link className="w-full" to="/">
           <div
             className={`linkText gap-4 hover:gap-6 w-full py-6  border-b border-gry hover:border-white active:border-white/40 duration-300 hover:text-white flex items-center ${
-              props.section === 0 ? "text-wht font-semibold" : ""
+              props.section === 0 ? "text-green font-semibold" : ""
             }`}
           >
             <ArrowUpRight />
@@ -88,7 +88,7 @@ const Header = (props) => {
         <Link className="w-full" to="/events">
           <div
             className={`linkText gap-4 hover:gap-6 w-full py-6  border-b border-gry hover:border-white active:border-white/40 duration-300 hover:text-white flex items-center ${
-              props.section === 1 ? "text-wht font-semibold" : ""
+              props.section === 1 ? "text-green font-semibold" : ""
             }`}
           >
             <ArrowUpRight />
@@ -98,7 +98,7 @@ const Header = (props) => {
         <Link className="w-full" to="/team">
           <div
             className={`linkText gap-4 hover:gap-6 w-full py-6  border-b border-gry hover:border-white active:border-white/40 duration-300 hover:text-white flex items-center ${
-              props.section === 2 ? "text-wht font-semibold" : ""
+              props.section === 2 ? "text-green font-semibold" : ""
             }`}
           >
             {" "}

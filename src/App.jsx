@@ -6,6 +6,7 @@ import Header from "./components/Header";
 import Teams from "./pages/Teams";
 import Register from "./pages/Register";
 import Footer from "./components/Footer";
+import HighlightDetails from "./pages/HighlightDetails";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -27,6 +28,7 @@ const App = () => {
           <Route path="" element={<Header section={0} />} />
           <Route path="events" element={<Header section={1} />} />
           <Route path="team" element={<Header section={2} />} />
+          <Route path="highlights" element={<Header section={0} />} />
         </Route>
       </Routes>
 
@@ -36,6 +38,7 @@ const App = () => {
           <Route path="events" element={<Events />} />
           <Route path="team" element={<Teams />} />
           <Route path="register" element={<Register />} />
+          <Route path="highlights" element={<HighlightDetails />} />
         </Route>
       </Routes>
 

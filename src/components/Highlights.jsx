@@ -1,12 +1,12 @@
 import React from "react";
 import HighlightCard from "./HighlightCard";
-import savage from "../assets/images/savage.png";
 import aminatou from "../assets/images/aminatou.jpg";
 import devfest from "../assets/images/devfest.jpg";
 import dataverse from "../assets/images/dataverse.jpg";
 const Highlights = () => {
   const [allHighlights, setAllHighlights] = React.useState([
     {
+      id: "1",
       date: "Oct 3, 2023",
       title: "GDG Caleb Members Secure 1st Place at Dataverse Hackathon",
       description:
@@ -14,9 +14,10 @@ const Highlights = () => {
       img: dataverse,
       color: "bg-blk",
       darkBg: true,
-      link: "#",
+      link: "/highlights?highlightId=1",
     },
     {
+      id: "2",
       date: "Aug 20, 2023",
       title: "Aminatou Tale wins at African Creativity Award",
       description:
@@ -24,17 +25,18 @@ const Highlights = () => {
       img: aminatou,
       color: "bg-red",
       darkBg: true,
-      link: "#",
+      link: "/highlights?highlightId=2",
     },
     {
-      date: "Aug 20, 2023",
+      id: "3",
+      date: "Mar 10, 2023",
       title: "GDG Caleb University Launch Event",
       description:
         "The GDG Caleb University Launch Event brought students together to celebrate tech, learning, and community.",
       img: devfest,
       color: "bg-yellow",
       darkBg: false,
-      link: "#",
+      link: "/highlights?highlightId=3",
     },
   ]);
   return (

@@ -237,7 +237,7 @@ function Home() {
           />
         </div>{" "}
         <p className="text-center max-w-137.5 mx-auto text-gry mt-6 textsm leading-relaxed">
-          GDG on Campus Caleb University - Ikorodu, Nigeria is an independent,
+          GDG on Campus Caleb University, Imota - Ikorodu, Nigeria is an independent,
           student-led community built and run by members of our campus, focused
           on learning, building, and growing through technology together.{" "}
           <a
