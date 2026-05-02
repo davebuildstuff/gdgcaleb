@@ -5,7 +5,7 @@ const MemberCard = ({ image, name, role, zodiac, linkedin, website }) => {
   return (
     <div
       style={{ backgroundImage: `url("${image}")`, aspectRatio: "1/1.3" }}
-      className="MemberCard bg-gry/30 opacity-80 hover:opacity-100 grayscale-100 hover:grayscale-0 duration-500 text-white overflow-hidden bg-no-repeat bg-cover bg-center flex flex-col justify-end"
+      className="MemberCard bg-gry/30 opacity-80 hover:opacity-100 duration-500 text-white overflow-hidden bg-no-repeat bg-cover bg-center flex flex-col justify-end"
     >
       <div className="">
 

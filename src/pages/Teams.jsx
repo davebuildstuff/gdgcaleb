@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from "react";
 import john from "../assets/images/john.webp";
 import david from "../assets/images/david-wht.png";
-import george from "../assets/images/george.jpg";
+import george from "../assets/images/george.png";
 import dein from "../assets/images/dein.webp";
 import stella from "../assets/images/stella.webp";
 import nelson from "../assets/images/nelson.webp";

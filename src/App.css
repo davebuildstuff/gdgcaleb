@@ -195,3 +195,12 @@ input[type="date"]::-webkit-calendar-picker-indicator {
   display: none;
   background: white;
 }
+
+ @media (width >= 64rem /* 1024px */) {
+.MemberCard{
+  filter: grayscale(100%);
+}
+.MemberCard:hover{
+  filter: grayscale(0%);
+}
+}
